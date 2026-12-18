@@ -45,6 +45,10 @@ If you don’t have a Prometheus server handy but still want to play around with
 2. Run `docker compose up` to start the local server
 3. Use `localhost:9090` as the source URL on the APT home screen, without any required auth
 
+## Related
+
+- [`last9/gpu-telemetry`](https://github.com/last9/gpu-telemetry): OpenTelemetry GPU monitoring (`l9gpu`) for NVIDIA, AMD, and Intel Gaudi clusters, including 17 `PrometheusRule` alerts (`alerts/prometheus/`) and Grafana dashboards.
+
 ## About Last9
 
 [Last9](https://last9.io) builds reliability tools for SRE and DevOps.
